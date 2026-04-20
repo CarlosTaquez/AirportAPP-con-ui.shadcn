@@ -20,6 +20,10 @@
     ],
     "baseUrl": ".",
     "paths": {
+      "@/components/ui/badge": ["./shims/ui/badge.tsx"],
+      "@/components/ui/card": ["./shims/ui/card.tsx"],
+      "@/components/ui/input": ["./shims/ui/input.tsx"],
+      "@/components/ui/table": ["./shims/ui/table.tsx"],
       "@/*": ["./*"]
     }
   },
